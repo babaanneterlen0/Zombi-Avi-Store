@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Zombi Avı Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background: linear-gradient(135deg, #051a05, #000000);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 25px 0;
+            border-bottom: 2px solid #2ecc71;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            color: #2ecc71;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .game-card {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(46, 204, 113, 0.2);
+            border-radius: 15px;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+            transition: 0.2s;
+            margin-bottom: 15px;
+        }
+
+        .game-card:active {
+            transform: scale(0.97);
+            background: rgba(46, 204, 113, 0.1);
+        }
+
+        .icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-right: 15px;
+        }
+
+        .standart-icon { background: #27ae60; }
+        .premium-icon { background: #f1c40f; color: #000; }
+
+        .details h3 { font-size: 1.1rem; margin-bottom: 3px; }
+        .details p { font-size: 0.8rem; opacity: 0.7; }
+
+        /* Yeni Eklenen "Diğer Oyunlar" Bölümü */
+        .others-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px dashed rgba(255, 255, 255, 0.2);
+            text-align: center;
+        }
+
+        .others-btn {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: 0.3s;
+        }
+
+        .others-btn:active {
+            background: #fff;
+            color: #000;
+            transform: scale(0.95);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.75rem;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Zombi Avı Store</h1>
+    </div>
+
+    <div class="container">
+        <a href="https://www.mediafire.com/file/5sunj5pzz6l4z4e/zombi+avı+.html/file" class="game-card">
+            <div class="icon standart-icon">🧟</div>
+            <div class="details">
+                <h3 style="color: #2ecc71;">Zombi Avı Standart</h3>
+                <p>Temel hayatta kalma deneyimi.</p>
+            </div>
+        </a>
+
+        <a href="https://www.mediafire.com/file/3pd9el7ghb7wryz/zombi+avı+ul.html/file" class="game-card" style="border-color: #f1c40f;">
+            <div class="icon premium-icon">💎</div>
+            <div class="details">
+                <h3 style="color: #f1c40f;">Zombi Avı Premium</h3>
+                <p>Tüm özellikler açık, sınırsız aksiyon!</p>
+            </div>
+        </a>
+
+        <div class="others-section">
+            <p style="margin-bottom: 15px; font-size: 0.8rem; opacity: 0.6;">Daha fazla macera mı arıyorsun?</p>
+            <a href="https://babaanneterlen0.github.io/Ultimate-Meteor-Uygulama-Magazasi/" class="others-btn">
+                🔍 Diğer Oyunlar
+            </a>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 Zombi Avı Games<br>
+    </div>
+
+</body>
+</html>
